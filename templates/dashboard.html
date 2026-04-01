@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <h1>Auto Comment Dashboard</h1>
+  <div>
+    <a href="/">Dashboard</a> | 
+    <a href="/accounts">Account Manager</a> | 
+    <a href="/tasks">Task Manager</a> | 
+    <a href="/logs">Log</a>
+  </div>
+  <hr/>
+  <h2>Account List</h2>
+  <table>
+    <tr>
+      <th>Username</th><th>Proxy</th><th>Status</th><th>Platform</th>
+    </tr>
+    {% for acc in accounts %}
+    <tr>
+      <td>{{ acc.username }}</td>
+      <td>{{ acc.proxy }}</td>
+      <td>{{ acc.status }}</td>
+      <td>{{ acc.platform }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  <br>
+  <form action="/start" method="post"><button type="submit">START</button></form>
+  <form action="/stop" method="post"><button type="submit">STOP</button></form>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <h2>Add Task</h2>
+  <form action="/tasks/add" method="post">
+    Platform:
+    <select name="platform">
+      <option value="facebook">Facebook</option>
+      <option value="tiktok">TikTok</option>
+      <option value="instagram">Instagram</option>
+    </select><br>
+    Link: <input name="link"><br>
+    Comment Text: <input name="comment_text"><br>
+    Username: <input name="username"><br>
+    <button type="submit">Add</button>
+  </form>
+  <hr>
+  <a href="/">⏪ Về Dashboard</a>
+</body>
+</html>

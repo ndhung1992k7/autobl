@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Account Manager</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <h2>Accounts</h2>
+  <table>
+    <tr>
+      <th>Username</th><th>Proxy</th><th>Status</th><th>Platform</th>
+    </tr>
+    {% for acc in accounts %}
+    <tr>
+      <td>{{ acc.username }}</td>
+      <td>{{ acc.proxy }}</td>
+      <td>{{ acc.status }}</td>
+      <td>{{ acc.platform }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  <h3>Add Account</h3>
+  <form action="/accounts/add" method="post">
+    Username: <input name="username"><br>
+    Cookie: <input name="cookie"><br>
+    Proxy: <input name="proxy"><br>
+    Platform: 
+    <select name="platform">
+      <option value="facebook">Facebook</option>
+      <option value="tiktok">TikTok</option>
+      <option value="instagram">Instagram</option>
+    </select><br>
+    <button type="submit">Add</button>
+  </form>
+  <hr>
+  <a href="/">⏪ Về Dashboard</a>
+</body>
+</html>

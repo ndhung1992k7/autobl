@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Logs</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <h2>Logs (last 100 lines)</h2>
+  <pre>
+    {% for line in logs %}
+      {{ line }}
+    {% endfor %}
+  </pre>
+  <a href="/">⏪ Về Dashboard</a>
+</body>
+</html>

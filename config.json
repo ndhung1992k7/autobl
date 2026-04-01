@@ -1,0 +1,6 @@
+{
+  "delay_min": 30,
+  "delay_max": 120,
+  "account_delay": 60,
+  "max_threads": 5
+}
